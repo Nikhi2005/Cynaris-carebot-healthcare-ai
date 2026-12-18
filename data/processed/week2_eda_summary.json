@@ -1,0 +1,24 @@
+{
+  "csv_rows": 800,
+  "csv_cols": 17,
+  "csv_class_balance": {
+    "Influenza": 100,
+    "Hypertension": 100,
+    "Type2Diabetes": 100,
+    "Pneumonia": 100,
+    "Healthy": 100,
+    "Anaemia": 100,
+    "Gastroenteritis": 100,
+    "Migraine": 100
+  },
+  "json_rows": 42,
+  "json_class_balance": {
+    "fever": 7,
+    "malaria": 7,
+    "diabetes": 7,
+    "cold_flu": 7,
+    "hypertension": 7,
+    "general_query": 7
+  },
+  "json_duplicate_texts": 2
+}
