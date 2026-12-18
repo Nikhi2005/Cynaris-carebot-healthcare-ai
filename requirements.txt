@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+spacy
+transformers
+fastapi
+uvicorn
+pydantic
