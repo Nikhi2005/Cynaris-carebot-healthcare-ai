@@ -1,0 +1,41 @@
+text,intent,confidence,text_clean
+i have high temperature,fever,0.92,i have high temperature
+running fever since 2 days,fever,0.86,running fever since 2 days
+body temperature 102,fever,0.82,body temperature 102
+fever with chills,fever,0.85,fever with chills
+mild fever in child,fever,0.89,mild fever in child
+what should I do if body temperature 102?,fever,0.88,what should i do if body temperature 102?
+what should I do if i have high temperature?,fever,0.85,what should i do if i have high temperature?
+suspected malaria symptoms,malaria,0.92,suspected malaria symptoms
+mosquito bite fever,malaria,0.93,mosquito bite fever
+chills and shivering,malaria,0.81,chills and shivering
+malarial test results,malaria,0.84,malarial test results
+malaria prevention tips,malaria,0.83,malaria prevention tips
+what should I do if malarial test results?,malaria,0.74,what should i do if malarial test results?
+what should I do if mosquito bite fever?,malaria,0.77,what should i do if mosquito bite fever?
+blood sugar high,diabetes,0.86,blood sugar high
+type 2 diabetes diet,diabetes,0.98,type 2 diabetes diet
+insulin dosage query,diabetes,0.8,insulin dosage query
+fasting glucose level,diabetes,0.89,fasting glucose level
+diabetic foot care,diabetes,0.92,diabetic foot care
+what should I do if blood sugar high?,diabetes,0.73,what should i do if blood sugar high?
+what should I do if type 2 diabetes diet?,diabetes,0.83,what should i do if type 2 diabetes diet?
+runny nose and cough,cold_flu,0.82,runny nose and cough
+sore throat medicine,cold_flu,0.82,sore throat medicine
+flu vaccination,cold_flu,0.84,flu vaccination
+cold symptoms relief,cold_flu,0.89,cold symptoms relief
+common cold treatment,cold_flu,0.95,common cold treatment
+what should I do if cold symptoms relief?,cold_flu,0.79,what should i do if cold symptoms relief?
+what should I do if runny nose and cough?,cold_flu,0.77,what should i do if runny nose and cough?
+high blood pressure reading,hypertension,0.89,high blood pressure reading
+BP medication query,hypertension,0.83,bp medication query
+hypertension diet,hypertension,0.84,hypertension diet
+stress and blood pressure,hypertension,0.95,stress and blood pressure
+BP monitoring,hypertension,0.85,bp monitoring
+what should I do if BP monitoring?,hypertension,0.84,what should i do if bp monitoring?
+nearest clinic hours,general_query,0.83,nearest clinic hours
+how to book appointment,general_query,0.8,how to book appointment
+health insurance claim,general_query,0.83,health insurance claim
+prescription renewal,general_query,0.93,prescription renewal
+lab test booking,general_query,0.84,lab test booking
+what should I do if lab test booking?,general_query,0.85,what should i do if lab test booking?

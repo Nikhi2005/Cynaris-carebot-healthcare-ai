@@ -1,0 +1,23 @@
+{
+  "nlp_pipeline_baseline_30_notes": {
+    "test_notes_evaluated": 30,
+    "diagnosis_accuracy": 1.0,
+    "medication_exact_match": 1.0,
+    "followup_exact_match": 1.0,
+    "json_schema_validity_rate": 1.0,
+    "mean_summary_token_f1": 0.7081
+  },
+  "tabular_diagnostic_baseline": {
+    "val_accuracy": 0.7917,
+    "test_accuracy": 0.825,
+    "test_macro_f1": 0.8234,
+    "test_macro_auc_roc": 0.9747
+  },
+  "sample_json_output": {
+    "note_id": "NOTE_091",
+    "diagnosis": "Type2Diabetes",
+    "medication": "Metformin 500mg twice daily after meals",
+    "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months",
+    "patient_summary": "Patient diagnosed with Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months."
+  }
+}

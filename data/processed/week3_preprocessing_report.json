@@ -1,0 +1,66 @@
+{
+  "tabular_total_rows": 800,
+  "split_counts": {
+    "train": 560,
+    "val": 120,
+    "test": 120
+  },
+  "train_class_counts": {
+    "Migraine": 70,
+    "Gastroenteritis": 70,
+    "Pneumonia": 70,
+    "Anaemia": 70,
+    "Type2Diabetes": 70,
+    "Hypertension": 70,
+    "Healthy": 70,
+    "Influenza": 70
+  },
+  "feature_distributions": {
+    "Age": {
+      "mean": 46.94,
+      "std": 16.71,
+      "min": 18.0,
+      "max": 75.0
+    },
+    "BMI": {
+      "mean": 26.23,
+      "std": 5.13,
+      "min": 17.0,
+      "max": 35.0
+    },
+    "BP_Systolic": {
+      "mean": 115.11,
+      "std": 8.9,
+      "min": 100.0,
+      "max": 130.0
+    },
+    "BP_Diastolic": {
+      "mean": 74.58,
+      "std": 5.81,
+      "min": 65.0,
+      "max": 84.0
+    },
+    "SpO2": {
+      "mean": 96.18,
+      "std": 2.63,
+      "min": 88.0,
+      "max": 99.0
+    },
+    "Glucose_mg_dL": {
+      "mean": 97.52,
+      "std": 37.44,
+      "min": 70.0,
+      "max": 250.0
+    },
+    "HbA1c": {
+      "mean": 4.77,
+      "std": 0.47,
+      "min": 4.0,
+      "max": 5.5
+    }
+  },
+  "intent_raw_rows": 42,
+  "intent_deduplicated_rows": 40,
+  "synthetic_notes_total": 120,
+  "synthetic_notes_test": 30
+}

@@ -1,0 +1,1322 @@
+[
+  {
+    "note_id": "NOTE_001",
+    "split": "train",
+    "transcript": "Patient P56, 63 year old M, presents with fatigue. Vitals show BP 115/81 mmHg, SpO2 97 percent, glucose 75 mg/dL, HbA1c 5.2. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (63y M) was evaluated for fatigue and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_002",
+    "split": "train",
+    "transcript": "Patient P624, 28 year old M, presents with fatigue. Vitals show BP 109/75 mmHg, SpO2 95 percent, glucose 91 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (28y M) was evaluated for fatigue and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_003",
+    "split": "train",
+    "transcript": "Patient P597, 43 year old F, presents with fatigue. Vitals show BP 116/83 mmHg, SpO2 96 percent, glucose 81 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (43y F) was evaluated for fatigue and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_004",
+    "split": "train",
+    "transcript": "Patient P20, 70 year old M, presents with fever, fatigue, breathlessness. Vitals show BP 117/82 mmHg, SpO2 88 percent, glucose 86 mg/dL, HbA1c 5.0. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (70y M) was evaluated for fever, fatigue, breathlessness and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_005",
+    "split": "train",
+    "transcript": "Patient P65, 59 year old F, presents with fever, cough, fatigue, nausea, headache. Vitals show BP 117/65 mmHg, SpO2 97 percent, glucose 76 mg/dL, HbA1c 5.0. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (59y F) was evaluated for fever, cough, fatigue, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_006",
+    "split": "train",
+    "transcript": "Patient P111, 44 year old F, presents with cough, fatigue. Vitals show BP 112/73 mmHg, SpO2 99 percent, glucose 75 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (44y F) was evaluated for cough, fatigue and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_007",
+    "split": "train",
+    "transcript": "Patient P470, 63 year old M, presents with fatigue, headache. Vitals show BP 108/69 mmHg, SpO2 99 percent, glucose 86 mg/dL, HbA1c 5.1. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (63y M) was evaluated for fatigue, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_008",
+    "split": "train",
+    "transcript": "Patient P572, 63 year old M, presents with fever, cough, fatigue, breathlessness, chest pain. Vitals show BP 100/73 mmHg, SpO2 91 percent, glucose 81 mg/dL, HbA1c 4.3. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (63y M) was evaluated for fever, cough, fatigue, breathlessness, chest pain and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_009",
+    "split": "train",
+    "transcript": "Patient P694, 54 year old M, presents with fatigue, headache. Vitals show BP 104/72 mmHg, SpO2 95 percent, glucose 77 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (54y M) was evaluated for fatigue, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_010",
+    "split": "train",
+    "transcript": "Patient P234, 46 year old M, presents with chest pain, nausea. Vitals show BP 123/68 mmHg, SpO2 97 percent, glucose 90 mg/dL, HbA1c 5.5. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (46y M) was evaluated for chest pain, nausea and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_011",
+    "split": "train",
+    "transcript": "Patient P145, 50 year old F, presents with fever, cough, breathlessness, chest pain. Vitals show BP 118/84 mmHg, SpO2 99 percent, glucose 89 mg/dL, HbA1c 5.1. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (50y F) was evaluated for fever, cough, breathlessness, chest pain and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_012",
+    "split": "train",
+    "transcript": "Patient P790, 20 year old M, presents with fatigue, headache. Vitals show BP 121/76 mmHg, SpO2 95 percent, glucose 86 mg/dL, HbA1c 5.1. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (20y M) was evaluated for fatigue, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_013",
+    "split": "train",
+    "transcript": "Patient P96, 24 year old M, presents with chest pain. Vitals show BP 110/66 mmHg, SpO2 96 percent, glucose 75 mg/dL, HbA1c 4.0. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (24y M) was evaluated for chest pain and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_014",
+    "split": "train",
+    "transcript": "Patient P186, 68 year old M, presents with breathlessness, chest pain. Vitals show BP 101/66 mmHg, SpO2 98 percent, glucose 87 mg/dL, HbA1c 4.2. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (68y M) was evaluated for breathlessness, chest pain and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_015",
+    "split": "train",
+    "transcript": "Patient P168, 73 year old M, presents with fatigue. Vitals show BP 126/66 mmHg, SpO2 95 percent, glucose 71 mg/dL, HbA1c 5.1. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (73y M) was evaluated for fatigue and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_016",
+    "split": "train",
+    "transcript": "Patient P564, 35 year old M, presents with fever, cough, fatigue, breathlessness, chest pain, nausea. Vitals show BP 125/68 mmHg, SpO2 88 percent, glucose 89 mg/dL, HbA1c 4.5. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (35y M) was evaluated for fever, cough, fatigue, breathlessness, chest pain, nausea and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_017",
+    "split": "train",
+    "transcript": "Patient P500, 50 year old M, presents with fever, cough, fatigue, breathlessness, chest pain. Vitals show BP 122/65 mmHg, SpO2 90 percent, glucose 78 mg/dL, HbA1c 5.1. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (50y M) was evaluated for fever, cough, fatigue, breathlessness, chest pain and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_018",
+    "split": "train",
+    "transcript": "Patient P433, 46 year old F, presents with fever, cough, fatigue, nausea, headache. Vitals show BP 127/71 mmHg, SpO2 99 percent, glucose 94 mg/dL, HbA1c 4.6. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (46y F) was evaluated for fever, cough, fatigue, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_019",
+    "split": "train",
+    "transcript": "Patient P775, 27 year old F, presents with cough, fatigue, nausea, headache. Vitals show BP 130/68 mmHg, SpO2 95 percent, glucose 81 mg/dL, HbA1c 5.1. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (27y F) was evaluated for cough, fatigue, nausea, headache and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_020",
+    "split": "train",
+    "transcript": "Patient P392, 67 year old M, presents with fatigue, nausea. Vitals show BP 121/79 mmHg, SpO2 96 percent, glucose 79 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (67y M) was evaluated for fatigue, nausea and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_021",
+    "split": "train",
+    "transcript": "Patient P390, 68 year old M, presents with fatigue, chest pain. Vitals show BP 112/79 mmHg, SpO2 96 percent, glucose 89 mg/dL, HbA1c 5.3. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (68y M) was evaluated for fatigue, chest pain and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_022",
+    "split": "train",
+    "transcript": "Patient P601, 41 year old F, presents with nausea, headache. Vitals show BP 114/65 mmHg, SpO2 99 percent, glucose 79 mg/dL, HbA1c 4.1. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (41y F) was evaluated for nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_023",
+    "split": "train",
+    "transcript": "Patient P460, 42 year old M, presents with fever, cough, breathlessness, chest pain. Vitals show BP 100/73 mmHg, SpO2 90 percent, glucose 97 mg/dL, HbA1c 5.2. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (42y M) was evaluated for fever, cough, breathlessness, chest pain and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_024",
+    "split": "train",
+    "transcript": "Patient P42, 70 year old M, presents with headache. Vitals show BP 121/78 mmHg, SpO2 95 percent, glucose 87 mg/dL, HbA1c 5.3. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (70y M) was evaluated for headache and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_025",
+    "split": "train",
+    "transcript": "Patient P664, 75 year old M, presents with fatigue. Vitals show BP 120/73 mmHg, SpO2 98 percent, glucose 78 mg/dL, HbA1c 4.4. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (75y M) was evaluated for fatigue and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_026",
+    "split": "train",
+    "transcript": "Patient P600, 40 year old M, presents with cough, chest pain. Vitals show BP 100/79 mmHg, SpO2 98 percent, glucose 70 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (40y M) was evaluated for cough, chest pain and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_027",
+    "split": "train",
+    "transcript": "Patient P484, 19 year old M, presents with fever, cough, fatigue, breathlessness, chest pain. Vitals show BP 108/74 mmHg, SpO2 94 percent, glucose 77 mg/dL, HbA1c 5.5. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (19y M) was evaluated for fever, cough, fatigue, breathlessness, chest pain and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_028",
+    "split": "train",
+    "transcript": "Patient P21, 23 year old F, presents with fever. Vitals show BP 118/81 mmHg, SpO2 99 percent, glucose 71 mg/dL, HbA1c 4.0. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (23y F) was evaluated for fever and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_029",
+    "split": "train",
+    "transcript": "Patient P170, 22 year old M, presents with fever, headache. Vitals show BP 110/71 mmHg, SpO2 99 percent, glucose 84 mg/dL, HbA1c 4.7. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (22y M) was evaluated for fever, headache and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_030",
+    "split": "train",
+    "transcript": "Patient P611, 64 year old F, presents with fatigue, nausea. Vitals show BP 122/75 mmHg, SpO2 95 percent, glucose 205 mg/dL, HbA1c 4.9. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (64y F) was evaluated for fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_031",
+    "split": "train",
+    "transcript": "Patient P482, 28 year old M, presents with chest pain. Vitals show BP 129/71 mmHg, SpO2 96 percent, glucose 74 mg/dL, HbA1c 4.1. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (28y M) was evaluated for chest pain and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_032",
+    "split": "train",
+    "transcript": "Patient P5, 28 year old F, presents with fatigue, chest pain. Vitals show BP 111/74 mmHg, SpO2 98 percent, glucose 75 mg/dL, HbA1c 4.1. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (28y F) was evaluated for fatigue, chest pain and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_033",
+    "split": "train",
+    "transcript": "Patient P119, 65 year old F, presents with fatigue, nausea. Vitals show BP 119/82 mmHg, SpO2 96 percent, glucose 77 mg/dL, HbA1c 4.1. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (65y F) was evaluated for fatigue, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_034",
+    "split": "train",
+    "transcript": "Patient P162, 41 year old M, presents with chest pain. Vitals show BP 123/74 mmHg, SpO2 95 percent, glucose 78 mg/dL, HbA1c 4.0. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (41y M) was evaluated for chest pain and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_035",
+    "split": "train",
+    "transcript": "Patient P296, 43 year old M, presents with fatigue, chest pain. Vitals show BP 109/81 mmHg, SpO2 99 percent, glucose 76 mg/dL, HbA1c 4.6. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (43y M) was evaluated for fatigue, chest pain and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_036",
+    "split": "train",
+    "transcript": "Patient P146, 63 year old M, presents with breathlessness, chest pain, headache. Vitals show BP 126/76 mmHg, SpO2 99 percent, glucose 83 mg/dL, HbA1c 4.5. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (63y M) was evaluated for breathlessness, chest pain, headache and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_037",
+    "split": "train",
+    "transcript": "Patient P402, 41 year old M, presents with chest pain. Vitals show BP 117/81 mmHg, SpO2 99 percent, glucose 80 mg/dL, HbA1c 5.2. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (41y M) was evaluated for chest pain and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_038",
+    "split": "train",
+    "transcript": "Patient P183, 50 year old F, presents with fatigue, chest pain, nausea. Vitals show BP 128/79 mmHg, SpO2 98 percent, glucose 96 mg/dL, HbA1c 4.4. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (50y F) was evaluated for fatigue, chest pain, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_039",
+    "split": "train",
+    "transcript": "Patient P419, 74 year old F, presents with cough, fatigue. Vitals show BP 116/69 mmHg, SpO2 97 percent, glucose 229 mg/dL, HbA1c 4.5. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (74y F) was evaluated for cough, fatigue and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_040",
+    "split": "train",
+    "transcript": "Patient P288, 19 year old M, presents with fatigue, headache. Vitals show BP 128/76 mmHg, SpO2 99 percent, glucose 91 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (19y M) was evaluated for fatigue, headache and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_041",
+    "split": "train",
+    "transcript": "Patient P156, 41 year old M, presents with fever, fatigue, breathlessness, chest pain, nausea. Vitals show BP 112/69 mmHg, SpO2 91 percent, glucose 94 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (41y M) was evaluated for fever, fatigue, breathlessness, chest pain, nausea and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_042",
+    "split": "train",
+    "transcript": "Patient P759, 26 year old F, presents with fatigue, breathlessness, nausea, headache. Vitals show BP 107/69 mmHg, SpO2 96 percent, glucose 91 mg/dL, HbA1c 4.1. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (26y F) was evaluated for fatigue, breathlessness, nausea, headache and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_043",
+    "split": "train",
+    "transcript": "Patient P285, 46 year old F, presents with breathlessness, chest pain. Vitals show BP 114/82 mmHg, SpO2 96 percent, glucose 84 mg/dL, HbA1c 4.7. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (46y F) was evaluated for breathlessness, chest pain and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_044",
+    "split": "train",
+    "transcript": "Patient P39, 28 year old F, presents with chest pain. Vitals show BP 127/70 mmHg, SpO2 98 percent, glucose 95 mg/dL, HbA1c 5.5. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (28y F) was evaluated for chest pain and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_045",
+    "split": "train",
+    "transcript": "Patient P95, 25 year old F, presents with fatigue, nausea. Vitals show BP 108/75 mmHg, SpO2 97 percent, glucose 83 mg/dL, HbA1c 5.3. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (25y F) was evaluated for fatigue, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_046",
+    "split": "train",
+    "transcript": "Patient P334, 25 year old M, presents with fatigue. Vitals show BP 127/79 mmHg, SpO2 99 percent, glucose 85 mg/dL, HbA1c 4.6. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (25y M) was evaluated for fatigue and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_047",
+    "split": "train",
+    "transcript": "Patient P118, 42 year old M, presents with fatigue, headache. Vitals show BP 108/72 mmHg, SpO2 95 percent, glucose 78 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (42y M) was evaluated for fatigue, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_048",
+    "split": "train",
+    "transcript": "Patient P298, 35 year old M, presents with chest pain, headache. Vitals show BP 105/68 mmHg, SpO2 98 percent, glucose 74 mg/dL, HbA1c 4.9. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (35y M) was evaluated for chest pain, headache and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_049",
+    "split": "train",
+    "transcript": "Patient P421, 49 year old F, presents with headache. Vitals show BP 108/75 mmHg, SpO2 99 percent, glucose 93 mg/dL, HbA1c 5.0. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (49y F) was evaluated for headache and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_050",
+    "split": "train",
+    "transcript": "Patient P280, 59 year old M, presents with fever, cough, fatigue. Vitals show BP 110/73 mmHg, SpO2 97 percent, glucose 90 mg/dL, HbA1c 4.2. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (59y M) was evaluated for fever, cough, fatigue and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_051",
+    "split": "train",
+    "transcript": "Patient P35, 71 year old F, presents with fever, fatigue, breathlessness, nausea. Vitals show BP 119/81 mmHg, SpO2 99 percent, glucose 243 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (71y F) was evaluated for fever, fatigue, breathlessness, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_052",
+    "split": "train",
+    "transcript": "Patient P519, 36 year old F, presents with fatigue, chest pain, nausea. Vitals show BP 112/81 mmHg, SpO2 98 percent, glucose 84 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (36y F) was evaluated for fatigue, chest pain, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_053",
+    "split": "train",
+    "transcript": "Patient P369, 64 year old F, presents with fever, cough, fatigue, nausea. Vitals show BP 109/73 mmHg, SpO2 99 percent, glucose 72 mg/dL, HbA1c 5.5. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (64y F) was evaluated for fever, cough, fatigue, nausea and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_054",
+    "split": "train",
+    "transcript": "Patient P33, 30 year old F, presents with fever, cough, fatigue, nausea, headache. Vitals show BP 121/81 mmHg, SpO2 99 percent, glucose 80 mg/dL, HbA1c 5.1. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (30y F) was evaluated for fever, cough, fatigue, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_055",
+    "split": "train",
+    "transcript": "Patient P13, 27 year old F, presents with cough. Vitals show BP 100/70 mmHg, SpO2 96 percent, glucose 97 mg/dL, HbA1c 5.1. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (27y F) was evaluated for cough and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_056",
+    "split": "train",
+    "transcript": "Patient P23, 27 year old F, presents with fatigue, nausea, headache. Vitals show BP 104/71 mmHg, SpO2 99 percent, glucose 97 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (27y F) was evaluated for fatigue, nausea, headache and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_057",
+    "split": "train",
+    "transcript": "Patient P130, 71 year old M, presents with no acute symptoms. Vitals show BP 113/75 mmHg, SpO2 99 percent, glucose 93 mg/dL, HbA1c 5.2. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (71y M) was evaluated for no acute symptoms and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_058",
+    "split": "train",
+    "transcript": "Patient P139, 22 year old F, presents with fatigue, nausea. Vitals show BP 117/75 mmHg, SpO2 95 percent, glucose 136 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (22y F) was evaluated for fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_059",
+    "split": "train",
+    "transcript": "Patient P131, 27 year old F, presents with no acute symptoms. Vitals show BP 118/66 mmHg, SpO2 95 percent, glucose 171 mg/dL, HbA1c 4.6. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (27y F) was evaluated for no acute symptoms and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_060",
+    "split": "train",
+    "transcript": "Patient P279, 71 year old F, presents with cough, fatigue, nausea. Vitals show BP 100/72 mmHg, SpO2 98 percent, glucose 90 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (71y F) was evaluated for cough, fatigue, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_061",
+    "split": "train",
+    "transcript": "Patient P556, 23 year old M, presents with fever, cough, fatigue, breathlessness, chest pain, headache. Vitals show BP 109/68 mmHg, SpO2 91 percent, glucose 97 mg/dL, HbA1c 4.3. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (23y M) was evaluated for fever, cough, fatigue, breathlessness, chest pain, headache and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_062",
+    "split": "train",
+    "transcript": "Patient P755, 24 year old F, presents with fever, fatigue, nausea. Vitals show BP 103/73 mmHg, SpO2 96 percent, glucose 225 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (24y F) was evaluated for fever, fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_063",
+    "split": "train",
+    "transcript": "Patient P422, 66 year old M, presents with no acute symptoms. Vitals show BP 103/84 mmHg, SpO2 97 percent, glucose 99 mg/dL, HbA1c 4.6. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (66y M) was evaluated for no acute symptoms and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_064",
+    "split": "train",
+    "transcript": "Patient P722, 62 year old M, presents with chest pain. Vitals show BP 103/84 mmHg, SpO2 96 percent, glucose 70 mg/dL, HbA1c 4.6. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (62y M) was evaluated for chest pain and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_065",
+    "split": "train",
+    "transcript": "Patient P497, 59 year old F, presents with fever, cough, nausea, headache. Vitals show BP 130/81 mmHg, SpO2 96 percent, glucose 86 mg/dL, HbA1c 4.5. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (59y F) was evaluated for fever, cough, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_066",
+    "split": "train",
+    "transcript": "Patient P729, 31 year old F, presents with fever, cough, fatigue, nausea, headache. Vitals show BP 118/77 mmHg, SpO2 99 percent, glucose 92 mg/dL, HbA1c 4.0. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (31y F) was evaluated for fever, cough, fatigue, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_067",
+    "split": "train",
+    "transcript": "Patient P125, 31 year old F, presents with cough, chest pain. Vitals show BP 103/69 mmHg, SpO2 96 percent, glucose 75 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (31y F) was evaluated for cough, chest pain and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_068",
+    "split": "train",
+    "transcript": "Patient P623, 48 year old F, presents with fatigue, breathlessness, nausea. Vitals show BP 119/69 mmHg, SpO2 96 percent, glucose 89 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (48y F) was evaluated for fatigue, breathlessness, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_069",
+    "split": "train",
+    "transcript": "Patient P598, 42 year old M, presents with fatigue, breathlessness, chest pain, headache. Vitals show BP 122/77 mmHg, SpO2 95 percent, glucose 92 mg/dL, HbA1c 4.9. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (42y M) was evaluated for fatigue, breathlessness, chest pain, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_070",
+    "split": "train",
+    "transcript": "Patient P684, 27 year old M, presents with cough, fatigue, breathlessness, chest pain. Vitals show BP 102/72 mmHg, SpO2 88 percent, glucose 92 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (27y M) was evaluated for cough, fatigue, breathlessness, chest pain and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_071",
+    "split": "train",
+    "transcript": "Patient P262, 65 year old M, presents with fatigue, headache. Vitals show BP 103/70 mmHg, SpO2 99 percent, glucose 87 mg/dL, HbA1c 4.2. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (65y M) was evaluated for fatigue, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_072",
+    "split": "train",
+    "transcript": "Patient P238, 72 year old M, presents with nausea, headache. Vitals show BP 119/80 mmHg, SpO2 97 percent, glucose 75 mg/dL, HbA1c 4.5. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (72y M) was evaluated for nausea, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_073",
+    "split": "train",
+    "transcript": "Patient P89, 23 year old F, presents with fever, cough, fatigue, nausea, headache. Vitals show BP 125/80 mmHg, SpO2 96 percent, glucose 81 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (23y F) was evaluated for fever, cough, fatigue, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_074",
+    "split": "train",
+    "transcript": "Patient P263, 53 year old F, presents with fatigue, breathlessness, nausea. Vitals show BP 101/66 mmHg, SpO2 95 percent, glucose 84 mg/dL, HbA1c 5.3. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (53y F) was evaluated for fatigue, breathlessness, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_075",
+    "split": "train",
+    "transcript": "Patient P659, 73 year old F, presents with fatigue, nausea. Vitals show BP 110/70 mmHg, SpO2 99 percent, glucose 136 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (73y F) was evaluated for fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_076",
+    "split": "train",
+    "transcript": "Patient P716, 38 year old M, presents with fever, cough, fatigue, breathlessness, chest pain, nausea. Vitals show BP 122/71 mmHg, SpO2 92 percent, glucose 92 mg/dL, HbA1c 5.3. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (38y M) was evaluated for fever, cough, fatigue, breathlessness, chest pain, nausea and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_077",
+    "split": "train",
+    "transcript": "Patient P57, 25 year old F, presents with fever, cough, fatigue, chest pain, nausea. Vitals show BP 111/66 mmHg, SpO2 97 percent, glucose 97 mg/dL, HbA1c 5.3. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (25y F) was evaluated for fever, cough, fatigue, chest pain, nausea and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_078",
+    "split": "train",
+    "transcript": "Patient P603, 65 year old F, presents with fatigue, nausea. Vitals show BP 124/70 mmHg, SpO2 99 percent, glucose 143 mg/dL, HbA1c 4.0. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (65y F) was evaluated for fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_079",
+    "split": "train",
+    "transcript": "Patient P778, 57 year old M, presents with cough, chest pain, headache. Vitals show BP 116/79 mmHg, SpO2 95 percent, glucose 74 mg/dL, HbA1c 5.0. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (57y M) was evaluated for cough, chest pain, headache and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_080",
+    "split": "train",
+    "transcript": "Patient P203, 72 year old F, presents with fatigue. Vitals show BP 119/74 mmHg, SpO2 95 percent, glucose 220 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (72y F) was evaluated for fatigue and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_081",
+    "split": "train",
+    "transcript": "Patient P469, 18 year old F, presents with no acute symptoms. Vitals show BP 111/74 mmHg, SpO2 99 percent, glucose 87 mg/dL, HbA1c 4.0. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (18y F) was evaluated for no acute symptoms and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_082",
+    "split": "train",
+    "transcript": "Patient P26, 23 year old M, presents with fatigue, chest pain. Vitals show BP 105/68 mmHg, SpO2 98 percent, glucose 91 mg/dL, HbA1c 4.0. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (23y M) was evaluated for fatigue, chest pain and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_083",
+    "split": "train",
+    "transcript": "Patient P148, 39 year old M, presents with fever, cough, fatigue, breathlessness, chest pain. Vitals show BP 114/70 mmHg, SpO2 88 percent, glucose 73 mg/dL, HbA1c 4.2. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (39y M) was evaluated for fever, cough, fatigue, breathlessness, chest pain and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_084",
+    "split": "train",
+    "transcript": "Patient P581, 64 year old F, presents with cough, fatigue, breathlessness. Vitals show BP 115/74 mmHg, SpO2 98 percent, glucose 94 mg/dL, HbA1c 4.9. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (64y F) was evaluated for cough, fatigue, breathlessness and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_085",
+    "split": "train",
+    "transcript": "Patient P43, 19 year old F, presents with fatigue, nausea. Vitals show BP 119/73 mmHg, SpO2 99 percent, glucose 217 mg/dL, HbA1c 4.3. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (19y F) was evaluated for fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_086",
+    "split": "train",
+    "transcript": "Patient P760, 26 year old M, presents with cough, fatigue, breathlessness, nausea. Vitals show BP 130/73 mmHg, SpO2 98 percent, glucose 81 mg/dL, HbA1c 4.3. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (26y M) was evaluated for cough, fatigue, breathlessness, nausea and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_087",
+    "split": "train",
+    "transcript": "Patient P375, 20 year old F, presents with fever, fatigue, nausea. Vitals show BP 123/75 mmHg, SpO2 96 percent, glucose 90 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (20y F) was evaluated for fever, fatigue, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_088",
+    "split": "train",
+    "transcript": "Patient P506, 34 year old M, presents with chest pain. Vitals show BP 127/75 mmHg, SpO2 98 percent, glucose 73 mg/dL, HbA1c 4.4. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (34y M) was evaluated for chest pain and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_089",
+    "split": "train",
+    "transcript": "Patient P645, 61 year old F, presents with breathlessness. Vitals show BP 129/71 mmHg, SpO2 96 percent, glucose 86 mg/dL, HbA1c 5.2. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (61y F) was evaluated for breathlessness and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_090",
+    "split": "train",
+    "transcript": "Patient P157, 32 year old F, presents with no acute symptoms. Vitals show BP 112/77 mmHg, SpO2 97 percent, glucose 75 mg/dL, HbA1c 5.3. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (32y F) was evaluated for no acute symptoms and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_091",
+    "split": "test",
+    "transcript": "Patient P163, 22 year old F, presents with fatigue, nausea. Vitals show BP 100/70 mmHg, SpO2 98 percent, glucose 173 mg/dL, HbA1c 4.0. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (22y F) was evaluated for fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_092",
+    "split": "test",
+    "transcript": "Patient P129, 70 year old F, presents with fever, cough, fatigue, nausea, headache. Vitals show BP 120/79 mmHg, SpO2 97 percent, glucose 98 mg/dL, HbA1c 4.9. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (70y F) was evaluated for fever, cough, fatigue, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_093",
+    "split": "test",
+    "transcript": "Patient P28, 68 year old M, presents with cough, fatigue, breathlessness, chest pain, nausea. Vitals show BP 102/67 mmHg, SpO2 94 percent, glucose 94 mg/dL, HbA1c 5.5. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (68y M) was evaluated for cough, fatigue, breathlessness, chest pain, nausea and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_094",
+    "split": "test",
+    "transcript": "Patient P574, 70 year old M, presents with fatigue. Vitals show BP 100/69 mmHg, SpO2 98 percent, glucose 98 mg/dL, HbA1c 4.6. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (70y M) was evaluated for fatigue and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_095",
+    "split": "test",
+    "transcript": "Patient P14, 35 year old M, presents with cough, fatigue, headache. Vitals show BP 128/77 mmHg, SpO2 98 percent, glucose 93 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (35y M) was evaluated for cough, fatigue, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_096",
+    "split": "test",
+    "transcript": "Patient P537, 53 year old F, presents with fever, cough, fatigue, breathlessness, headache. Vitals show BP 107/76 mmHg, SpO2 98 percent, glucose 77 mg/dL, HbA1c 4.0. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (53y F) was evaluated for fever, cough, fatigue, breathlessness, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_097",
+    "split": "test",
+    "transcript": "Patient P444, 69 year old M, presents with fever, fatigue, breathlessness, chest pain. Vitals show BP 120/80 mmHg, SpO2 89 percent, glucose 96 mg/dL, HbA1c 5.2. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (69y M) was evaluated for fever, fatigue, breathlessness, chest pain and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_098",
+    "split": "test",
+    "transcript": "Patient P606, 57 year old M, presents with fever, fatigue, chest pain. Vitals show BP 107/82 mmHg, SpO2 95 percent, glucose 80 mg/dL, HbA1c 5.5. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (57y M) was evaluated for fever, fatigue, chest pain and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_099",
+    "split": "test",
+    "transcript": "Patient P308, 60 year old M, presents with fever, fatigue, breathlessness, chest pain. Vitals show BP 120/77 mmHg, SpO2 90 percent, glucose 77 mg/dL, HbA1c 5.3. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (60y M) was evaluated for fever, fatigue, breathlessness, chest pain and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_100",
+    "split": "test",
+    "transcript": "Patient P253, 47 year old F, presents with fever. Vitals show BP 130/78 mmHg, SpO2 97 percent, glucose 82 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (47y F) was evaluated for fever and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_101",
+    "split": "test",
+    "transcript": "Patient P233, 24 year old F, presents with fever, fatigue, nausea, headache. Vitals show BP 130/68 mmHg, SpO2 97 percent, glucose 71 mg/dL, HbA1c 4.4. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (24y F) was evaluated for fever, fatigue, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_102",
+    "split": "test",
+    "transcript": "Patient P184, 45 year old M, presents with fatigue. Vitals show BP 122/65 mmHg, SpO2 96 percent, glucose 86 mg/dL, HbA1c 4.8. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (45y M) was evaluated for fatigue and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_103",
+    "split": "test",
+    "transcript": "Patient P85, 32 year old F, presents with nausea. Vitals show BP 103/79 mmHg, SpO2 96 percent, glucose 73 mg/dL, HbA1c 4.3. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (32y F) was evaluated for nausea and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_104",
+    "split": "test",
+    "transcript": "Patient P437, 28 year old F, presents with fever, breathlessness. Vitals show BP 113/83 mmHg, SpO2 96 percent, glucose 90 mg/dL, HbA1c 5.2. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (28y F) was evaluated for fever, breathlessness and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_105",
+    "split": "test",
+    "transcript": "Patient P765, 59 year old F, presents with fever, chest pain. Vitals show BP 103/83 mmHg, SpO2 97 percent, glucose 97 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Healthy. Prescribed Multivitamin supplement once daily. Routine annual preventive health checkup in 12 months.",
+    "entities": {
+      "diagnosis": "Healthy",
+      "medication": "Multivitamin supplement once daily",
+      "follow_up": "Routine annual preventive health checkup in 12 months"
+    },
+    "reference_summary": "The patient (59y F) was evaluated for fever, chest pain and diagnosed with Healthy. Treatment initiated with Multivitamin supplement once daily, with instructions to routine annual preventive health checkup in 12 months."
+  },
+  {
+    "note_id": "NOTE_106",
+    "split": "test",
+    "transcript": "Patient P271, 23 year old F, presents with fatigue, nausea. Vitals show BP 107/76 mmHg, SpO2 95 percent, glucose 79 mg/dL, HbA1c 4.4. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (23y F) was evaluated for fatigue, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_107",
+    "split": "test",
+    "transcript": "Patient P745, 28 year old F, presents with fever, cough, fatigue, nausea, headache. Vitals show BP 104/73 mmHg, SpO2 97 percent, glucose 85 mg/dL, HbA1c 5.3. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (28y F) was evaluated for fever, cough, fatigue, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_108",
+    "split": "test",
+    "transcript": "Patient P387, 37 year old F, presents with cough, fatigue, breathlessness, chest pain, nausea. Vitals show BP 123/81 mmHg, SpO2 98 percent, glucose 243 mg/dL, HbA1c 4.1. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (37y F) was evaluated for cough, fatigue, breathlessness, chest pain, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_109",
+    "split": "test",
+    "transcript": "Patient P19, 19 year old F, presents with fatigue, nausea. Vitals show BP 127/80 mmHg, SpO2 98 percent, glucose 132 mg/dL, HbA1c 4.3. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (19y F) was evaluated for fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_110",
+    "split": "test",
+    "transcript": "Patient P295, 49 year old F, presents with fever, nausea. Vitals show BP 129/84 mmHg, SpO2 99 percent, glucose 74 mg/dL, HbA1c 5.2. Clinical assessment confirms diagnosis of Gastroenteritis. Prescribed ORS hydration therapy and Ondansetron 4mg as needed. Return in 3 days if symptoms do not resolve.",
+    "entities": {
+      "diagnosis": "Gastroenteritis",
+      "medication": "ORS hydration therapy and Ondansetron 4mg as needed",
+      "follow_up": "Return in 3 days if symptoms do not resolve"
+    },
+    "reference_summary": "The patient (49y F) was evaluated for fever, nausea and diagnosed with Gastroenteritis. Treatment initiated with ORS hydration therapy and Ondansetron 4mg as needed, with instructions to return in 3 days if symptoms do not resolve."
+  },
+  {
+    "note_id": "NOTE_111",
+    "split": "test",
+    "transcript": "Patient P166, 59 year old M, presents with fatigue, headache. Vitals show BP 111/72 mmHg, SpO2 98 percent, glucose 95 mg/dL, HbA1c 5.0. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (59y M) was evaluated for fatigue, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_112",
+    "split": "test",
+    "transcript": "Patient P698, 28 year old M, presents with chest pain. Vitals show BP 100/68 mmHg, SpO2 96 percent, glucose 72 mg/dL, HbA1c 5.5. Clinical assessment confirms diagnosis of Hypertension. Prescribed Amlodipine 5mg once daily in the morning. Recheck blood pressure in 2 weeks with daily home BP log.",
+    "entities": {
+      "diagnosis": "Hypertension",
+      "medication": "Amlodipine 5mg once daily in the morning",
+      "follow_up": "Recheck blood pressure in 2 weeks with daily home BP log"
+    },
+    "reference_summary": "The patient (28y M) was evaluated for chest pain and diagnosed with Hypertension. Treatment initiated with Amlodipine 5mg once daily in the morning, with instructions to recheck blood pressure in 2 weeks with daily home bp log."
+  },
+  {
+    "note_id": "NOTE_113",
+    "split": "test",
+    "transcript": "Patient P787, 21 year old F, presents with fatigue, breathlessness, nausea. Vitals show BP 100/72 mmHg, SpO2 96 percent, glucose 146 mg/dL, HbA1c 5.2. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (21y F) was evaluated for fatigue, breathlessness, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_114",
+    "split": "test",
+    "transcript": "Patient P192, 44 year old M, presents with fatigue. Vitals show BP 102/68 mmHg, SpO2 97 percent, glucose 90 mg/dL, HbA1c 4.7. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (44y M) was evaluated for fatigue and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_115",
+    "split": "test",
+    "transcript": "Patient P174, 37 year old M, presents with fatigue, headache. Vitals show BP 112/71 mmHg, SpO2 98 percent, glucose 87 mg/dL, HbA1c 4.6. Clinical assessment confirms diagnosis of Anaemia. Prescribed Ferrous Sulfate 200mg once daily with Vitamin C. Repeat complete blood count and haemoglobin in 4 weeks.",
+    "entities": {
+      "diagnosis": "Anaemia",
+      "medication": "Ferrous Sulfate 200mg once daily with Vitamin C",
+      "follow_up": "Repeat complete blood count and haemoglobin in 4 weeks"
+    },
+    "reference_summary": "The patient (37y M) was evaluated for fatigue, headache and diagnosed with Anaemia. Treatment initiated with Ferrous Sulfate 200mg once daily with Vitamin C, with instructions to repeat complete blood count and haemoglobin in 4 weeks."
+  },
+  {
+    "note_id": "NOTE_116",
+    "split": "test",
+    "transcript": "Patient P284, 45 year old M, presents with fever, cough, fatigue, breathlessness, chest pain. Vitals show BP 114/82 mmHg, SpO2 94 percent, glucose 74 mg/dL, HbA1c 4.2. Clinical assessment confirms diagnosis of Pneumonia. Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days.",
+    "entities": {
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days"
+    },
+    "reference_summary": "The patient (45y M) was evaluated for fever, cough, fatigue, breathlessness, chest pain and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days."
+  },
+  {
+    "note_id": "NOTE_117",
+    "split": "test",
+    "transcript": "Patient P97, 57 year old F, presents with fever, breathlessness, nausea, headache. Vitals show BP 116/82 mmHg, SpO2 98 percent, glucose 93 mg/dL, HbA1c 4.1. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+    "entities": {
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours"
+    },
+    "reference_summary": "The patient (57y F) was evaluated for fever, breathlessness, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours."
+  },
+  {
+    "note_id": "NOTE_118",
+    "split": "test",
+    "transcript": "Patient P467, 32 year old F, presents with fatigue, nausea. Vitals show BP 107/71 mmHg, SpO2 96 percent, glucose 229 mg/dL, HbA1c 4.7. Clinical assessment confirms diagnosis of Type2Diabetes. Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months.",
+    "entities": {
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months"
+    },
+    "reference_summary": "The patient (32y F) was evaluated for fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months."
+  },
+  {
+    "note_id": "NOTE_119",
+    "split": "test",
+    "transcript": "Patient P208, 57 year old M, presents with no acute symptoms. Vitals show BP 105/67 mmHg, SpO2 99 percent, glucose 80 mg/dL, HbA1c 5.4. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (57y M) was evaluated for no acute symptoms and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  },
+  {
+    "note_id": "NOTE_120",
+    "split": "test",
+    "transcript": "Patient P232, 61 year old M, presents with breathlessness, nausea. Vitals show BP 111/70 mmHg, SpO2 95 percent, glucose 85 mg/dL, HbA1c 4.6. Clinical assessment confirms diagnosis of Migraine. Prescribed Sumatriptan 50mg at onset of headache and Naproxen 500mg. Neurology follow-up in 4 weeks with headache diary.",
+    "entities": {
+      "diagnosis": "Migraine",
+      "medication": "Sumatriptan 50mg at onset of headache and Naproxen 500mg",
+      "follow_up": "Neurology follow-up in 4 weeks with headache diary"
+    },
+    "reference_summary": "The patient (61y M) was evaluated for breathlessness, nausea and diagnosed with Migraine. Treatment initiated with Sumatriptan 50mg at onset of headache and Naproxen 500mg, with instructions to neurology follow-up in 4 weeks with headache diary."
+  }
+]
