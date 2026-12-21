@@ -47,3 +47,22 @@ carebot-client/
 - **Failure Mode 2 — Multi-Sentence / Multi-Drug Prescriptions:** Split sentences (e.g., `"Advised Metformin 500mg. Also take Atorvastatin 10mg."`) truncate after the first period, capturing only the primary medication.
 - **Failure Mode 3 — Negation & Differential Diagnosis:** Bag-of-words n-grams can assign elevated confidence to ruled-out conditions (e.g., `"ruled out for Pneumonia, confirmed Influenza"`).
 - **Next Steps (Phase 2 Upgrade):** Replace regex + TF-IDF extraction with a fine-tuned token-level **spaCy / BioClinicalBERT NER** model using BIO tagging (`B-DIAG`, `B-MED`, `B-FOLLOWUP`) and a schema-constrained LLM summarizer.
+
+
+## Week 5 — Structured JSON Output: Plan, Baseline & Pass/Fail Checklist
+
+### 1. Baseline Metric Table (`aiml_labelled_samples.json` — 40 Cleaned Unique Records)
+| Evaluation Metric | Naive Baseline (Starting Point) | Schema-Enforced Draft Baseline | Target Benchmark (Phase 2/3) |
+| :--- | :---: | :---: | :---: |
+| **JSON Syntax Parse Rate** | 1.0000 (40/40) | 1.0000 (40/40) | **1.0000** |
+| **Strict Pydantic Schema Pass Rate** | 0.0000 (0/40) | 1.0000 (40/40) | **1.0000** |
+| **Required Field Completeness** | 0.1250 (1/8 fields) | 1.0000 (8/8 fields) | **1.0000** |
+| **Intent Classification Accuracy** | — | 0.6000 (10-note split) | **≥ 0.8500** |
+| **Intent Classification Macro-F1** | — | 0.5667 (10-note split) | **≥ 0.8500** |
+
+### 2. Concrete Pass/Fail Acceptance Checks for "Structured JSON Output"
+1. **Check 1 — Valid JSON Syntax (`json.loads`):** Output parses without syntax errors (`PASS` if 100%, `FAIL` otherwise). *Input:* `aiml_labelled_samples.json` & 30 synthetic transcripts.
+2. **Check 2 — Mandatory Top-Level Keys:** Contains all 8 schema keys (`record_id`, `source_type`, `clinical_intent_or_diagnosis`, `confidence_score`, `medications`, `follow_up_action`, `requires_clinical_escalation`, `patient_summary`). *Input:* Generated JSON payload.
+3. **Check 3 — Strict Data Types & Bounds:** `confidence_score` is float $\in [0.0, 1.0]$, `medications` is a typed list of objects (`name`, `dosage`, `frequency`), and `requires_clinical_escalation` is boolean. *Input:* Pydantic `ClinicalStructuredRecord` validator.
+4. **Check 4 — Non-Empty Clinical Fields & Summary:** `clinical_intent_or_diagnosis` and `follow_up_action` are non-empty, and `patient_summary` is $\ge 15$ characters. *Input:* Grounded NER + LLM output.
+5. **Check 5 — Zero Hallucinated / Non-PHI Fields:** No real patient identifiers (SSN, phone, real names) and zero ungrounded drugs outside transcript context. *Input:* Source transcript vs. JSON diff check.

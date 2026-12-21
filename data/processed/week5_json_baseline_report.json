@@ -1,0 +1,36 @@
+{
+  "dataset_exploration": {
+    "raw_records": 42,
+    "duplicates_removed": 2,
+    "clean_unique_records": 40,
+    "intent_classes": {
+      "fever": 7,
+      "malaria": 7,
+      "diabetes": 7,
+      "cold_flu": 7,
+      "hypertension": 6,
+      "general_query": 6
+    },
+    "confidence_mean": 0.852,
+    "confidence_std": 0.0569,
+    "confidence_min": 0.73,
+    "confidence_max": 0.98
+  },
+  "baseline_metrics": {
+    "intent_classification_accuracy": 0.6,
+    "intent_classification_macro_f1": 0.5278,
+    "naive_baseline_schema_pass_rate": 0.0,
+    "naive_baseline_field_completeness": 0.125,
+    "draft_pydantic_schema_pass_rate": 1.0
+  },
+  "sample_target_json": {
+    "record_id": "REC_001",
+    "source_type": "patient_query",
+    "clinical_intent_or_diagnosis": "fever",
+    "confidence_score": 0.92,
+    "medications": [],
+    "follow_up_action": "Urgent physician consultation advised",
+    "requires_clinical_escalation": true,
+    "patient_summary": "Patient inquiry categorized under fever (confidence 0.92)."
+  }
+}
