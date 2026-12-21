@@ -1,0 +1,89 @@
+{
+  "held_out_test_notes_count": 30,
+  "reference_test_cases_loaded": 10,
+  "metric_table": {
+    "Diagnosis_Extraction": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0
+    },
+    "Medication_Extraction": {
+      "exact_match_rate": 1.0,
+      "matched_notes": "30/30"
+    },
+    "FollowUp_Extraction": {
+      "exact_match_rate": 1.0,
+      "matched_notes": "30/30"
+    },
+    "Structured_JSON_and_Summary": {
+      "valid_json_rate": 1.0,
+      "summary_generation_rate": 1.0,
+      "synthetic_non_phi_verified": true
+    }
+  },
+  "error_analysis_stress_test": [
+    {
+      "case": "ASR missing punctuation + medical shorthand",
+      "extracted": {
+        "diagnosis": "Hypertension",
+        "diagnosis_confidence": 0.2943,
+        "medication": "Tab Amlodipine 5mg OD F/U 2 wks",
+        "follow_up": "",
+        "patient_summary": "Clinical Assessment: Hypertension (confidence 0.29). Prescribed Tab Amlodipine 5mg OD F/U 2 wks. Follow-up pending review."
+      },
+      "medication_matched": false,
+      "followup_matched": false
+    },
+    {
+      "case": "Negated diagnosis / comorbidity phrasing",
+      "extracted": {
+        "diagnosis": "Pneumonia",
+        "diagnosis_confidence": 0.2425,
+        "medication": "Oseltamivir 75mg BD",
+        "follow_up": "Review in 5 days",
+        "patient_summary": "Clinical Assessment: Pneumonia (confidence 0.24). Prescribed Oseltamivir 75mg BD. Review in 5 days."
+      },
+      "medication_matched": true,
+      "followup_matched": true
+    },
+    {
+      "case": "Multi-drug regimen separated by periods",
+      "extracted": {
+        "diagnosis": "Type2Diabetes",
+        "diagnosis_confidence": 0.414,
+        "medication": "Atorvastatin 10mg",
+        "follow_up": "Repeat HbA1c in 3 months",
+        "patient_summary": "Clinical Assessment: Type2Diabetes (confidence 0.41). Prescribed Atorvastatin 10mg. Repeat HbA1c in 3 months."
+      },
+      "medication_matched": false,
+      "followup_matched": true
+    }
+  ],
+  "sample_extracted_records": [
+    {
+      "note_id": "NOTE_091",
+      "diagnosis": "Type2Diabetes",
+      "diagnosis_confidence": 0.7577,
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months",
+      "patient_summary": "Clinical Assessment: Type2Diabetes (confidence 0.76). Prescribed Metformin 500mg twice daily after meals. Repeat fasting blood glucose and HbA1c in 3 months."
+    },
+    {
+      "note_id": "NOTE_092",
+      "diagnosis": "Influenza",
+      "diagnosis_confidence": 0.7862,
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours",
+      "patient_summary": "Clinical Assessment: Influenza (confidence 0.79). Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours."
+    },
+    {
+      "note_id": "NOTE_093",
+      "diagnosis": "Pneumonia",
+      "diagnosis_confidence": 0.7531,
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days",
+      "patient_summary": "Clinical Assessment: Pneumonia (confidence 0.75). Prescribed Amoxicillin-Clavulanate 625mg three times daily for 7 days. Repeat chest X-ray and clinical review in 7 days."
+    }
+  ]
+}
