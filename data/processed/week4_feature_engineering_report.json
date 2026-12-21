@@ -1,0 +1,27 @@
+{
+  "nulls_verified": 0,
+  "engineered_features": [
+    "Pulse_Pressure",
+    "MAP",
+    "Symptom_Count",
+    "Glucose_HbA1c_Ratio"
+  ],
+  "total_transformed_features": 19,
+  "convergence_warnings_count": 0,
+  "model_metrics": {
+    "Scaled_Logistic_Regression": {
+      "val_accuracy": 0.825,
+      "test_accuracy": 0.8083,
+      "test_macro_f1": 0.8067,
+      "test_macro_auc_roc": 0.973,
+      "probability_rmse": 0.1852
+    },
+    "Decision_Tree_Classifier": {
+      "val_accuracy": 0.8167,
+      "test_accuracy": 0.8333,
+      "test_macro_f1": 0.8324,
+      "test_macro_auc_roc": 0.9309,
+      "probability_rmse": 0.1887
+    }
+  }
+}
