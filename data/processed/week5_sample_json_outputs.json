@@ -1,0 +1,62 @@
+{
+  "validation_summary": {
+    "total_records_tested": 40,
+    "valid_json_syntax_rate": 1.0,
+    "pydantic_schema_pass_rate": 1.0,
+    "field_completeness_rate": 1.0,
+    "non_phi_compliance": "PASS"
+  },
+  "validated_examples": [
+    {
+      "input_text": "body temperature 102",
+      "generated_json": {
+        "record_id": "REC_003",
+        "source_type": "patient_query",
+        "clinical_intent_or_diagnosis": "fever",
+        "confidence_score": 0.82,
+        "medications": [],
+        "follow_up_action": "Urgent physician consultation advised",
+        "requires_clinical_escalation": true,
+        "patient_summary": "Patient reported elevated body temperature (102 F) classified under fever intent (confidence 0.82); escalated for urgent clinical review."
+      },
+      "acceptance_check_results": {
+        "check_1_valid_json_syntax": "PASS",
+        "check_2_all_8_required_keys": "PASS",
+        "check_3_strict_types_and_bounds": "PASS",
+        "check_4_clinical_grounding_nonempty": "PASS",
+        "check_5_zero_phi_pii": "PASS"
+      }
+    },
+    {
+      "input_text": "Patient P1, 20 year old F, presents with fever, cough. Clinical assessment confirms diagnosis of Influenza. Prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS. Follow up in 5 days or earlier if fever persists beyond 72 hours.",
+      "generated_json": {
+        "record_id": "NOTE_095",
+        "source_type": "doctor_transcript",
+        "clinical_intent_or_diagnosis": "Influenza",
+        "confidence_score": 0.96,
+        "medications": [
+          {
+            "name": "Oseltamivir",
+            "dosage": "75mg",
+            "frequency": "twice daily for 5 days"
+          },
+          {
+            "name": "Paracetamol",
+            "dosage": "650mg",
+            "frequency": "SOS"
+          }
+        ],
+        "follow_up_action": "Follow up in 5 days or earlier if fever persists beyond 72 hours",
+        "requires_clinical_escalation": false,
+        "patient_summary": "20-year-old female diagnosed with Influenza; prescribed Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS with 5-day follow-up."
+      },
+      "acceptance_check_results": {
+        "check_1_valid_json_syntax": "PASS",
+        "check_2_all_8_required_keys": "PASS",
+        "check_3_strict_types_and_bounds": "PASS",
+        "check_4_clinical_grounding_nonempty": "PASS",
+        "check_5_zero_phi_pii": "PASS"
+      }
+    }
+  ]
+}
