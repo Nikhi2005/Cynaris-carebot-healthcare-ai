@@ -66,3 +66,16 @@ carebot-client/
 3. **Check 3 — Strict Data Types & Bounds:** `confidence_score` is float $\in [0.0, 1.0]$, `medications` is a typed list of objects (`name`, `dosage`, `frequency`), and `requires_clinical_escalation` is boolean. *Input:* Pydantic `ClinicalStructuredRecord` validator.
 4. **Check 4 — Non-Empty Clinical Fields & Summary:** `clinical_intent_or_diagnosis` and `follow_up_action` are non-empty, and `patient_summary` is $\ge 15$ characters. *Input:* Grounded NER + LLM output.
 5. **Check 5 — Zero Hallucinated / Non-PHI Fields:** No real patient identifiers (SSN, phone, real names) and zero ungrounded drugs outside transcript context. *Input:* Source transcript vs. JSON diff check.
+
+## Setup & Reproduction Guide
+```bash
+git clone [https://github.com/Nikhi2005/Cynaris-carebot-healthcare-ai.git](https://github.com/Nikhi2005/Cynaris-carebot-healthcare-ai.git)
+cd Cynaris-carebot-healthcare-ai
+python -m venv venv
+.\venv\Scripts\activate
+pip install -r requirements.txt
+pip install mlflow pytest
+python src/preprocessing.py
+python src/feature_engineering.py
+python src/train_mlflow_experiments.py
+pytest -v
