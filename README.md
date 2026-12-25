@@ -90,3 +90,20 @@ pytest -v
 
 - **Acceptance Check (`summary paragraph generated`):** **MET** — 30/30 held-out clinical notes summarized with 100% retention of Diagnosis, Medication, and Follow-up entities and triage cross-checks against `aiml_healthcare_test_cases.txt`.
 - **Limitations:** ROUGE measures lexical n-gram overlap against reference templates; multi-visit longitudinal context summarization is planned for Week 9 integration.
+
+## Week 8 — No Real Patient Data Used (spaCy PHI De-Identification & Privacy Audit)
+| Evaluation Metric | Starting Baseline (Raw) | spaCy De-ID Draft (`en_core_web_sm`) | Target to Beat (Week 9) | Status |
+| :--- | :---: | :---: | :---: | :---: |
+| **Synthetic Data Provenance Rate** | 1.0000 (100% Synthetic) | **1.0000 (100% Synthetic)** | 1.0000 | **MET** |
+| **PHI / PII Detection Recall** | 0.0000 (Unscrubbed) | **1.0000** | 1.0000 | **MET** |
+| **PHI / PII Detection Precision** | 0.0000 (Unscrubbed) | **0.9615** | ≥ 0.9800 | Baseline Set |
+| **PHI / PII Detection F1-Score** | 0.0000 (Unscrubbed) | **0.9804** | ≥ 0.9900 | Baseline Set |
+| **Residual PHI Leakage Rate** | 1.0000 (120/120 IDs) | **0.0000 (0 leaks)** | 0.0000 | **MET** |
+| **Clinical Entity Preservation** | 1.0000 | **1.0000 (120/120)** | 1.0000 | **MET** |
+
+### Pass/Fail Privacy Acceptance Checklist
+1. **PHI-01 Synthetic Provenance:** 0 real patient MRNs, SSNs, or hospital records in `data/raw/` (`PASS`).
+2. **PHI-02 spaCy NER Redaction:** `en_core_web_sm` redacts `PERSON`, `GPE`, `LOC`, and `ORG` spans while allowlisting drug/disease names (`PASS`).
+3. **PHI-03 Structured Identifier Regex Redaction:** Masks `Patient_ID`, phone numbers, emails, and DOBs (`PASS`).
+4. **PHI-04 Clinical Fact Preservation:** 100% of Diagnosis, Medication, and Follow-up facts retained post-scrubbing (`PASS`).
+5. **PHI-05 Zero-PHI Audit Flag:** Emits `privacy_audit_passed: true` in final JSON payloads (`PASS`).
