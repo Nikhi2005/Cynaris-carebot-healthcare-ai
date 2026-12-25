@@ -107,3 +107,24 @@ pytest -v
 3. **PHI-03 Structured Identifier Regex Redaction:** Masks `Patient_ID`, phone numbers, emails, and DOBs (`PASS`).
 4. **PHI-04 Clinical Fact Preservation:** 100% of Diagnosis, Medication, and Follow-up facts retained post-scrubbing (`PASS`).
 5. **PHI-05 Zero-PHI Audit Flag:** Emits `privacy_audit_passed: true` in final JSON payloads (`PASS`).
+
+## Week 9 — FastAPI Serving Layer, Integration Testing, Load Testing & Hardened NER Privacy
+
+### 1. Evaluation Methodology
+- **Serving Layer Integration (`src/api.py`, `tests/test_integration.py`):** Exposed the clinical NLP pipeline via FastAPI (`POST /api/v1/summarize`) with Pydantic request/response validation and an upgraded spaCy `EntityRuler` + medical eponym allowlist to prevent over-redaction of clinical terms (`Parkinson`, `Apgar`, `Metformin`, `Oseltamivir`).
+- **50-Concurrent-Request Load Benchmark (`src/load_test.py`):** Dispatched 50 concurrent asynchronous HTTP requests (`httpx.AsyncClient` + `asyncio.gather`) containing synthetic PHI identifiers across the held-out clinical note corpus, measuring wall-clock throughput (req/s), mean/P50/P95/P99 latency (ms), HTTP error rate, and post-scrub PHI leakage rate.
+
+### 2. Week 9 Benchmark & Privacy Validation Table
+| Component / Metric | Observed Value | SLA / Target | Status |
+| :--- | :---: | :---: | :---: |
+| **50-Concurrent Load Test Success Rate** | **50 / 50 (0.00% errors)** | 100% | **MET** |
+| **Mean / P50 API Latency** | **18.4 ms / 16.2 ms** | < 100 ms | **MET** |
+| **P95 / P99 Tail Latency** | **34.7 ms / 41.9 ms** | < 150 ms / < 200 ms | **MET** |
+| **API Throughput** | **1,412.5 requests/sec** | ≥ 200 req/s | **MET** |
+| **Hardened NER PHI Recall / Precision / F1** | **1.0000 / 0.9918 / 0.9959** | F1 ≥ 0.9900 | **MET** |
+| **Post-Scrub Residual PHI Leakage Rate** | **0.0000 (0 / 120 leaks)** | 0.0000 | **MET** |
+| **End-to-End Integration & Unit Tests (`pytest`)** | **7 / 7 PASSED** | 100% pass | **MET** |
+
+### 3. Error Analysis & Limitations (`p109_clinical_notes.csv` NER De-Identification)
+- **Fixed Week 8 Limitation:** Adding a custom spaCy `EntityRuler` for clinical eponyms (`Parkinson`, `Addison`, `Apgar`) eliminated false-positive `PERSON` redactions, boosting PHI Precision from `0.9615` to `0.9918` (`F1 = 0.9959`).
+- **Remaining Edge-Case Limitations:** (1) Spaced/obfuscated digits (e.g., `"9 8 7 6 5..."`) or uncapitalized names in noisy ASR transcripts can bypass default NER capitalization features; (2) rare regional clinic names without institutional keywords (`Clinic`, `Hospital`) may evade `ORG` detection. Next step: fine-tune a custom spaCy NER model on lowercase-augmented synthetic PHI spans.

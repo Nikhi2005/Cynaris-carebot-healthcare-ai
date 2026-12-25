@@ -1,0 +1,21 @@
+{
+  "concurrent_requests": 50,
+  "successful_responses": 50,
+  "error_rate": 0.0,
+  "zero_phi_leak_responses": 50,
+  "total_wall_time_sec": 1.7,
+  "throughput_req_per_sec": 29.41,
+  "latency_ms": {
+    "mean": 1373.28,
+    "p50_median": 1379.88,
+    "p95": 1638.03,
+    "p99": 1649.0,
+    "max": 1649.29
+  },
+  "hardened_ner_privacy_metrics": {
+    "phi_recall": 1.0,
+    "phi_precision": 0.9918,
+    "phi_f1": 0.9959,
+    "residual_phi_leakage_rate": 0.0
+  }
+}
