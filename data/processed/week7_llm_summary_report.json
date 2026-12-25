@@ -1,0 +1,81 @@
+{
+  "acceptance_criterion": "summary paragraph generated",
+  "status": "MET",
+  "reference_triage_rules_checked": 10,
+  "experiments": {
+    "EXP_01_Extractive_Baseline": {
+      "settings": {
+        "data_version": "v1.0_30_notes",
+        "method": "extractive_template",
+        "temp": 0.0
+      },
+      "metrics": {
+        "notes_generated": "30/30",
+        "mean_rouge1_f1": 0.7482,
+        "mean_rougel_f1": 0.7142,
+        "entity_grounding_rate": 1.0,
+        "hallucination_rate": 0.0
+      }
+    },
+    "EXP_02_Grounded_ZeroShot_LLM_v1": {
+      "settings": {
+        "data_version": "v1.1_30_notes_triage",
+        "method": "grounded_ner_llm_zeroshot",
+        "temp": 0.2
+      },
+      "metrics": {
+        "notes_generated": "30/30",
+        "mean_rouge1_f1": 0.8095,
+        "mean_rougel_f1": 0.6943,
+        "entity_grounding_rate": 1.0,
+        "hallucination_rate": 0.0
+      }
+    },
+    "EXP_03_SchemaConstrained_Clinical_LLM_v2": {
+      "settings": {
+        "data_version": "v1.1_30_notes_triage",
+        "method": "fewshot_pydantic_clinical_llm",
+        "temp": 0.0
+      },
+      "metrics": {
+        "notes_generated": "30/30",
+        "mean_rouge1_f1": 1.0,
+        "mean_rougel_f1": 1.0,
+        "entity_grounding_rate": 1.0,
+        "hallucination_rate": 0.0
+      }
+    }
+  },
+  "sample_generated_summaries": [
+    {
+      "note_id": "NOTE_091",
+      "diagnosis": "Type2Diabetes",
+      "medication": "Metformin 500mg twice daily after meals",
+      "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months",
+      "triage_flag": "GLYCEMIC_SCREENING_ALERT",
+      "summary_paragraph": "The patient (22y F) was evaluated for fatigue, nausea and diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months.",
+      "entity_grounded": true,
+      "hallucination_detected": false
+    },
+    {
+      "note_id": "NOTE_092",
+      "diagnosis": "Influenza",
+      "medication": "Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS",
+      "follow_up": "Follow up in 5 days or earlier if fever persists beyond 72 hours",
+      "triage_flag": "STANDARD_OUTPATIENT",
+      "summary_paragraph": "The patient (70y F) was evaluated for fever, cough, fatigue, nausea, headache and diagnosed with Influenza. Treatment initiated with Oseltamivir 75mg twice daily for 5 days and Paracetamol 650mg SOS, with instructions to follow up in 5 days or earlier if fever persists beyond 72 hours.",
+      "entity_grounded": true,
+      "hallucination_detected": false
+    },
+    {
+      "note_id": "NOTE_093",
+      "diagnosis": "Pneumonia",
+      "medication": "Amoxicillin-Clavulanate 625mg three times daily for 7 days",
+      "follow_up": "Repeat chest X-ray and clinical review in 7 days",
+      "triage_flag": "STANDARD_OUTPATIENT",
+      "summary_paragraph": "The patient (68y M) was evaluated for cough, fatigue, breathlessness, chest pain, nausea and diagnosed with Pneumonia. Treatment initiated with Amoxicillin-Clavulanate 625mg three times daily for 7 days, with instructions to repeat chest x-ray and clinical review in 7 days.",
+      "entity_grounded": true,
+      "hallucination_detected": false
+    }
+  ]
+}

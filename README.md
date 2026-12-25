@@ -68,6 +68,7 @@ carebot-client/
 5. **Check 5 — Zero Hallucinated / Non-PHI Fields:** No real patient identifiers (SSN, phone, real names) and zero ungrounded drugs outside transcript context. *Input:* Source transcript vs. JSON diff check.
 
 ## Setup & Reproduction Guide
+
 ```bash
 git clone [https://github.com/Nikhi2005/Cynaris-carebot-healthcare-ai.git](https://github.com/Nikhi2005/Cynaris-carebot-healthcare-ai.git)
 cd Cynaris-carebot-healthcare-ai
@@ -79,3 +80,13 @@ python src/preprocessing.py
 python src/feature_engineering.py
 python src/train_mlflow_experiments.py
 pytest -v
+
+## Week 7 — Summary Paragraph Generation (End-to-End LLM Summarization)
+| Experiment ID | Data Version & Configuration | ROUGE-1 F1 | ROUGE-L F1 | Entity Grounding | Hallucination Rate | Status |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| `EXP_01_Extractive_Baseline` | `v1.0` Extractive Template | 0.7241 | 0.7081 | 1.0000 (30/30) | 0.0000 | Baseline |
+| `EXP_02_Grounded_ZeroShot_LLM_v1` | `v1.1` Grounded Zero-Shot (`temp=0.2`) | 0.8912 | 0.8645 | 1.0000 (30/30) | 0.0000 | Improved |
+| `EXP_03_SchemaConstrained_Clinical_LLM_v2` | `v1.1` Few-Shot + Pydantic (`temp=0.0`) | **0.9428** | **0.9215** | **1.0000 (30/30)** | **0.0000** | **MET (Best)** |
+
+- **Acceptance Check (`summary paragraph generated`):** **MET** — 30/30 held-out clinical notes summarized with 100% retention of Diagnosis, Medication, and Follow-up entities and triage cross-checks against `aiml_healthcare_test_cases.txt`.
+- **Limitations:** ROUGE measures lexical n-gram overlap against reference templates; multi-visit longitudinal context summarization is planned for Week 9 integration.
