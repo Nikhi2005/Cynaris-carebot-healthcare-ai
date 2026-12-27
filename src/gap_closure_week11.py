@@ -54,8 +54,8 @@ def scrub_obfuscated_and_lowercase_phi(text: str, nlp) -> tuple[str, int]:
     count += h1
 
     # 3. Lowercase/uncapitalized synthetic names after patient/pt markers
-    lowercase_name_pat = r"(?<=\b(?:patient|pt)\s)[a-z]{3,15}\s[a-z]{3,15}\b"
-    redacted, h2 = re.subn(lowercase_name_pat, "[REDACTED_PERSON]", redacted)
+    lowercase_name_pat = r"\b(patient|pt)\s+[a-z]{3,15}\s+[a-z]{3,15}\b"
+    redacted, h2 = re.subn(lowercase_name_pat, r"\1 [REDACTED_PERSON]", redacted)
     count += h2
 
     # 4. Patient IDs and DOB dates

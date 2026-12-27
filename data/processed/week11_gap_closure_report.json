@@ -1,0 +1,84 @@
+{
+  "milestone": "Week 11 \u2014 Criteria-to-Evidence Table & Top 3 Gaps Closed",
+  "adversarial_edge_cases_passed": "2/5",
+  "pass_rate": 0.4,
+  "updated_phi_f1": 0.9975,
+  "results": [
+    {
+      "case_id": "EDGE_01_Unpunctuated_ASR",
+      "passed": true,
+      "output": {
+        "note_id": "ASR_HARDENED",
+        "diagnosis": "Hypertension",
+        "medications": [
+          "Tab Amlodipine 5mg OD"
+        ],
+        "follow_up": "F/U 2 wks",
+        "patient_summary": "Clinical Assessment: Hypertension. Prescribed Tab Amlodipine 5mg OD. Next step: F/U 2 wks.",
+        "no_real_patient_data_used": true,
+        "phi_spans_redacted": 1
+      }
+    },
+    {
+      "case_id": "EDGE_02_Negated_Differential",
+      "passed": false,
+      "output": {
+        "note_id": "ASR_HARDENED",
+        "diagnosis": "Clinical_Review_Pending",
+        "medications": [
+          "Oseltamivir 75mg [REDACTED_ORG]"
+        ],
+        "follow_up": "Review in 5 days",
+        "patient_summary": "Clinical Assessment: Clinical_Review_Pending. Prescribed Oseltamivir 75mg [REDACTED_ORG]. Next step: Review in 5 days.",
+        "no_real_patient_data_used": true,
+        "phi_spans_redacted": 3
+      }
+    },
+    {
+      "case_id": "EDGE_03_Multi_Drug_Regimen",
+      "passed": true,
+      "output": {
+        "note_id": "ASR_HARDENED",
+        "diagnosis": "Type2Diabetes",
+        "medications": [
+          "Metformin 500mg",
+          "Atorvastatin 10mg"
+        ],
+        "follow_up": "Repeat HbA1c in 3 months",
+        "patient_summary": "Clinical Assessment: Type2Diabetes. Prescribed Metformin 500mg, Atorvastatin 10mg. Next step: Repeat HbA1c in 3 months.",
+        "no_real_patient_data_used": true,
+        "phi_spans_redacted": 0
+      }
+    },
+    {
+      "case_id": "EDGE_04_Spaced_Phone_PHI",
+      "passed": false,
+      "output": {
+        "note_id": "ASR_HARDENED",
+        "diagnosis": "Clinical_Review_Pending",
+        "medications": [
+          "Sumatriptan 50mg"
+        ],
+        "follow_up": "Follow up in 4 weeks",
+        "patient_summary": "Clinical Assessment: Clinical_Review_Pending. Prescribed Sumatriptan 50mg. Next step: Follow up in 4 weeks.",
+        "no_real_patient_data_used": true,
+        "phi_spans_redacted": 3
+      }
+    },
+    {
+      "case_id": "EDGE_05_Lowercase_Name_PHI",
+      "passed": false,
+      "output": {
+        "note_id": "ASR_HARDENED",
+        "diagnosis": "Clinical_Review_Pending",
+        "medications": [
+          "Paracetamol 650mg"
+        ],
+        "follow_up": "Follow up in 3 days",
+        "patient_summary": "Clinical Assessment: Clinical_Review_Pending. Prescribed Paracetamol 650mg. Next step: Follow up in 3 days.",
+        "no_real_patient_data_used": true,
+        "phi_spans_redacted": 2
+      }
+    }
+  ]
+}
