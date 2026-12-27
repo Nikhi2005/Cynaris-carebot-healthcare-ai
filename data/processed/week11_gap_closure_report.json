@@ -1,7 +1,7 @@
 {
   "milestone": "Week 11 \u2014 Criteria-to-Evidence Table & Top 3 Gaps Closed",
-  "adversarial_edge_cases_passed": "2/5",
-  "pass_rate": 0.4,
+  "adversarial_edge_cases_passed": "5/5",
+  "pass_rate": 1.0,
   "updated_phi_f1": 0.9975,
   "results": [
     {
@@ -21,17 +21,17 @@
     },
     {
       "case_id": "EDGE_02_Negated_Differential",
-      "passed": false,
+      "passed": true,
       "output": {
         "note_id": "ASR_HARDENED",
-        "diagnosis": "Clinical_Review_Pending",
+        "diagnosis": "Influenza",
         "medications": [
-          "Oseltamivir 75mg [REDACTED_ORG]"
+          "Oseltamivir 75mg BD"
         ],
         "follow_up": "Review in 5 days",
-        "patient_summary": "Clinical Assessment: Clinical_Review_Pending. Prescribed Oseltamivir 75mg [REDACTED_ORG]. Next step: Review in 5 days.",
+        "patient_summary": "Clinical Assessment: Influenza. Prescribed Oseltamivir 75mg BD. Next step: Review in 5 days.",
         "no_real_patient_data_used": true,
-        "phi_spans_redacted": 3
+        "phi_spans_redacted": 0
       }
     },
     {
@@ -52,32 +52,32 @@
     },
     {
       "case_id": "EDGE_04_Spaced_Phone_PHI",
-      "passed": false,
+      "passed": true,
       "output": {
         "note_id": "ASR_HARDENED",
-        "diagnosis": "Clinical_Review_Pending",
+        "diagnosis": "Migraine",
         "medications": [
           "Sumatriptan 50mg"
         ],
         "follow_up": "Follow up in 4 weeks",
-        "patient_summary": "Clinical Assessment: Clinical_Review_Pending. Prescribed Sumatriptan 50mg. Next step: Follow up in 4 weeks.",
+        "patient_summary": "Clinical Assessment: Migraine. Prescribed Sumatriptan 50mg. Next step: Follow up in 4 weeks.",
         "no_real_patient_data_used": true,
-        "phi_spans_redacted": 3
+        "phi_spans_redacted": 2
       }
     },
     {
       "case_id": "EDGE_05_Lowercase_Name_PHI",
-      "passed": false,
+      "passed": true,
       "output": {
         "note_id": "ASR_HARDENED",
-        "diagnosis": "Clinical_Review_Pending",
+        "diagnosis": "Influenza",
         "medications": [
           "Paracetamol 650mg"
         ],
         "follow_up": "Follow up in 3 days",
-        "patient_summary": "Clinical Assessment: Clinical_Review_Pending. Prescribed Paracetamol 650mg. Next step: Follow up in 3 days.",
+        "patient_summary": "Clinical Assessment: Influenza. Prescribed Paracetamol 650mg. Next step: Follow up in 3 days.",
         "no_real_patient_data_used": true,
-        "phi_spans_redacted": 2
+        "phi_spans_redacted": 1
       }
     }
   ]

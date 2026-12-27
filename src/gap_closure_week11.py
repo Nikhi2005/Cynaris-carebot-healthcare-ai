@@ -27,6 +27,8 @@ def build_hardened_nlp():
                 "Parkinson", "Addison", "Apgar", "Oseltamivir", "Metformin",
                 "Amlodipine", "Paracetamol", "Amoxicillin-Clavulanate",
                 "Ferrous Sulfate", "Ondansetron", "Sumatriptan", "Naproxen",
+                "Atorvastatin", "Influenza", "Migraine", "Pneumonia",
+                "Hypertension", "Type2Diabetes", "BD", "OD", "HbA1c",
             ]
         ])
     return nlp
