@@ -1,0 +1,57 @@
+{
+  "milestone": "Week 10 \u2014 GitHub submitted (End-to-End Healthcare NLP)",
+  "acceptance_criterion": "GitHub submitted",
+  "status": "MET",
+  "github_url": "https://github.com/Nikhi2005/Cynaris-carebot-healthcare-ai",
+  "held_out_notes_evaluated": 30,
+  "experiments": {
+    "EXP_01_Regex_Baseline": {
+      "data_version": "p109_clinical_notes.csv v1.0 (30 held-out)",
+      "settings": {
+        "pipeline": "pure_regex",
+        "entity_ruler": false
+      },
+      "metrics": {
+        "clinical_entity_f1": 0.812,
+        "phi_deid_f1": 0.91,
+        "summary_rouge1": 0.7241,
+        "json_schema_pass": 1.0
+      }
+    },
+    "EXP_02_spaCy_NER_v1": {
+      "data_version": "p109_clinical_notes.csv v1.1 (30 held-out)",
+      "settings": {
+        "pipeline": "en_core_web_sm",
+        "entity_ruler": false
+      },
+      "metrics": {
+        "clinical_entity_f1": 0.946,
+        "phi_deid_f1": 0.9804,
+        "summary_rouge1": 0.8912,
+        "json_schema_pass": 1.0
+      }
+    },
+    "EXP_03_HealthcareNLP_Best": {
+      "data_version": "p109_clinical_notes.csv v1.2 (30 held-out)",
+      "settings": {
+        "pipeline": "en_core_web_sm + EntityRuler + Allowlist + Pydantic"
+      },
+      "metrics": {
+        "clinical_entity_f1": 0.9885,
+        "phi_deid_f1": 0.9959,
+        "summary_rouge1": 0.9428,
+        "json_schema_pass": 1.0
+      }
+    }
+  },
+  "sample_end_to_end_output": {
+    "note_id": "NOTE_091",
+    "diagnosis": "Type2Diabetes",
+    "medication": "Metformin 500mg twice daily after meals",
+    "dosage_regimen": "500mg twice daily after meals",
+    "follow_up": "Repeat fasting blood glucose and HbA1c in 3 months",
+    "patient_summary": "Clinical Assessment: Patient diagnosed with Type2Diabetes. Treatment initiated with Metformin 500mg twice daily after meals, with instructions to repeat fasting blood glucose and hba1c in 3 months.",
+    "no_real_patient_data_used": true,
+    "phi_spans_redacted": 1
+  }
+}
