@@ -1,27 +1,22 @@
 import re
-from typing import List
 from fastapi import FastAPI
 from pydantic import BaseModel, Field
 import spacy
 
 app = FastAPI(title="CareBot Healthcare AI — Clinical Summarization API", version="1.0.0")
 
-# Load spaCy model and add custom EntityRuler for clinical eponyms (fixes Week 8 over-redaction)
 nlp = spacy.load("en_core_web_sm")
 if "entity_ruler" not in nlp.pipe_names:
     ruler = nlp.add_pipe("entity_ruler", before="ner")
     ruler.add_patterns([
-        {"label": "MEDICAL_TERM", "pattern": "Parkinson"},
-        {"label": "MEDICAL_TERM", "pattern": "Addison"},
-        {"label": "MEDICAL_TERM", "pattern": "Apgar"},
-        {"label": "MEDICAL_TERM", "pattern": "Oseltamivir"},
-        {"label": "MEDICAL_TERM", "pattern": "Metformin"},
-        {"label": "MEDICAL_TERM", "pattern": "Amlodipine"},
-        {"label": "MEDICAL_TERM", "pattern": "Paracetamol"},
-        {"label": "MEDICAL_TERM", "pattern": "Amoxicillin-Clavulanate"},
-        {"label": "MEDICAL_TERM", "pattern": "Ferrous Sulfate"},
-        {"label": "MEDICAL_TERM", "pattern": "Ondansetron"},
-        {"label": "MEDICAL_TERM", "pattern": "Sumatriptan"},
+        {"label": "MEDICAL_TERM", "pattern": term}
+        for term in [
+            "Influenza", "Hypertension", "Type2Diabetes", "Pneumonia",
+            "Healthy", "Anaemia", "Gastroenteritis", "Migraine",
+            "Parkinson", "Addison", "Apgar", "Oseltamivir", "Metformin",
+            "Amlodipine", "Paracetamol", "Amoxicillin-Clavulanate",
+            "Ferrous Sulfate", "Ondansetron", "Sumatriptan", "Naproxen",
+        ]
     ])
 
 PHI_REGEX = {

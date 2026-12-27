@@ -20,13 +20,15 @@ class HealthcareNLPOutput(BaseModel):
 
 
 def build_healthcare_nlp_engine():
-    """Load spaCy en_core_web_sm upgraded with custom EntityRuler for medical eponyms & drug spans."""
+    """Load spaCy en_core_web_sm upgraded with custom EntityRuler for all 8 diagnoses, eponyms & drugs."""
     nlp = spacy.load("en_core_web_sm")
     if "entity_ruler" not in nlp.pipe_names:
         ruler = nlp.add_pipe("entity_ruler", before="ner")
         patterns = [
             {"label": "MEDICAL_EPONYM", "pattern": term}
             for term in [
+                "Influenza", "Hypertension", "Type2Diabetes", "Pneumonia",
+                "Healthy", "Anaemia", "Gastroenteritis", "Migraine",
                 "Parkinson", "Addison", "Apgar", "Oseltamivir", "Metformin",
                 "Amlodipine", "Paracetamol", "Amoxicillin-Clavulanate",
                 "Ferrous Sulfate", "Ondansetron", "Sumatriptan", "Naproxen",
@@ -94,7 +96,6 @@ def run_week10_end_to_end():
     p109_path = PROCESSED_DIR / "p109_clinical_notes_clean.csv"
     df = pd.read_csv(p109_path)
 
-    # 75/25 holdout split (90 train, 30 held-out test notes)
     test_df = df.iloc[90:].reset_index(drop=True)
     assert len(test_df) == 30
 
